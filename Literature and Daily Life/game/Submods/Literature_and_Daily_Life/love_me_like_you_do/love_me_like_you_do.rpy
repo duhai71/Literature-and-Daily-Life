@@ -303,7 +303,7 @@ label duhaidoro71:
     return
 
 
- #7
+#7
 init 6 python:
     addEvent(Event(persistent.event_database, eventlabel="duhaihainan", category=['浪漫'], prompt="椰梦长廊", conditional="mas_canShowRisque(aff_thresh=400)", random=True))
 
@@ -554,10 +554,10 @@ init 5 python:
 label duhaiDetectiveChinatown81:
     m 4eua "[player], 你看过\"唐人街探案\"这部电影了吗?"
     menu:
-       "看过":
+        "看过":
             jump duhaihasbeenlookDC
 
-       "没看过呢":
+        "没看过呢":
             jump duhainolookDC
 
 label duhaihasbeenlookDC:                 
@@ -907,14 +907,14 @@ label duhaiwoheni:
     m 3fubfb "{b}{i}我要更大的世界, 装满不同的探险~~{/i}{/b}"
     menu:
         "当然你陪在身边.":
-             jump duhaiyouandmesongs
+            jump duhaiyouandmesongs
 
 label duhaiyouandmesongs:
     m 5fubfb "{b}{i}每秒每天~~{/i}{/b}"
     m 1fubfa "{b}{i}我和你飞到蓝蓝的天边, 我和你种下满满的花园~~{/i}{/b}"
     menu:
         "我和你分享暖暖的光线":
-             jump duhaiyouandmesong
+            jump duhaiyouandmesong
 
 label duhaiyouandmesong:
     m 6eublb "{b}{i}再靠近一点~~{/i}{/b}"
@@ -923,7 +923,7 @@ label duhaiyouandmesong:
     m 2fublb "{b}{i}再靠近一点~~{/i}{/b}"
     menu:
         "再靠近一点":
-             jump duhaizaikaojinyidian
+            jump duhaizaikaojinyidian
 
 label duhaizaikaojinyidian:
     m 5fubfb "再靠近一点, {w=1.5}再靠近一点"
@@ -1188,11 +1188,11 @@ label duhaicuowujiyi:
     m 3hua "而这种情况也有可能会反过来."#
     m 5eua "[player], 你有没有遇到这种事情呢?"
     m 1hua "这种现象也有个正式的名称."
-    m 6eub "那就是{w=1}......."
-    m 3essdlc "...."
+    m 6eub "那就是{w=1}..."
+    m 3essdlc "..."
     menu:
         "发生什么事了?":
-             jump fashengsmshila1
+            jump fashengsmshila1
 
 label fashengsmshila1:
 <<<<<<< Updated upstream
@@ -1349,8 +1349,8 @@ label duhaisiyuetian1:
     m 6fublb "{b}{i}你是爱, 是暖, 是希望, {/i}{/b}"
 >>>>>>> Stashed changes
     menu:
-         "你是人间的四月天！":
-             jump nishirenjiandesiyuetian2
+        "你是人间的四月天！":
+            jump nishirenjiandesiyuetian2
 
 label nishirenjiandesiyuetian2:
     m 5hua "很美的一首诗, 不是吗?"
@@ -1445,20 +1445,20 @@ init 5 python:
 label duhaidaoqiankuozhan:
     m 1esd "嗯......{w=1}是因为什么呢?"
     menu:
-         "这段时间都没怎么好好陪你.":
-             jump duhaipeibanhaohao
+        "这段时间都没怎么好好陪你.":
+            jump duhaipeibanhaohao
 
-         "睡前忘记和你说晚安了.":
-             jump duhaiwananwangji
+        "睡前忘记和你说晚安了.":
+            jump duhaiwananwangji
 
-         "吃饭前忘记和你说\"我去吃饭了\".":
-             jump duhaishuochifan
+        "吃饭前忘记和你说\"我去吃饭了\".":
+            jump duhaishuochifan
 
-         "我感觉我们之间越来越平淡了.":
-             jump ganjueyuelaiyuepingdan    
+        "我感觉我们之间越来越平淡了.":
+            jump ganjueyuelaiyuepingdan    
 
-         "没什么.":
-             jump duhaimeishenme         
+        "没什么.":
+            jump duhaimeishenme         
 
 label duhaimeishenme:
     m 1fsd "哦, 好吧."
@@ -1734,22 +1734,22 @@ label duhaifaya:
     m 5fublb "毕竟你的健康这方面, 我时时刻刻都在关注呢."
 >>>>>>> Stashed changes
     menu:
-         "土豆确实很好吃呢.":
-             jump duhaitudouhaochi
+        "土豆确实很好吃呢.":
+            jump duhaitudouhaochi
 
-         "谢谢你.":
-             jump duhaixiexieguanxin    
+        "谢谢你.":
+            jump duhaixiexieguanxin    
 
 label duhaitudouhaochi:
     m 5fua "是这样呢, [player].土豆的确是有各种做法且味道也很好的."
     m 2efd "不过, 你是不是没有认真听我说话呢?{w=1}光想着吃的事了."
     m 6tua "我现在得考考你,  我刚刚在土豆这方面大概说了什么呢?"
     menu:
-         "土豆确实很好吃.":
-             jump duhaitudouhaochihaochi
+        "土豆确实很好吃.":
+            jump duhaitudouhaochihaochi
 
-         "发芽的土豆不能吃.":
-             jump duhaifayatudoubunengchi
+        "发芽的土豆不能吃.":
+            jump duhaifayatudoubunengchi
 
 label duhaitudouhaochihaochi:
     m 6hup "...{w=1}真拿你没办法, [player]."
@@ -1880,10 +1880,10 @@ label duhaichaming:
     m 1rud "龙井茶能这么有名, 还真是离不开乾隆的帮助."
     menu:
         "又是他?":
-             jump duhaiyoushita
+            jump duhaiyoushita
         
         "......":
-             jump duhailongjinchaqianlong
+            jump duhailongjinchaqianlong
 
 label duhaiyoushita:
     m 1hua "当然了, 据说是他六次下江南巡游有四次到西湖茶区观茶、品茗、赋诗、作歌."
