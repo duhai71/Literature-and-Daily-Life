@@ -21,50 +21,50 @@ init 5 python:
             eventlabel="lzp_monika_sdgg41_41",
             category=["心理学"],
             prompt="房间里的大象",
-            conditional="mas_canShowRisque(aff_thresh=1000)",     
+            conditional="mas_canShowRisque(aff_thresh=1000)",
             action=EV_ACT_RANDOM,
             aff_range=(mas_aff.LOVE, None)
         )
     )
 
 label lzp_monika_sdgg41_41:
-    m 1ruc "[player],你有没有看见一头大象."
-    m 1lud "就在这个房间里面."
-    m 1husdrc "突然这么问是很奇怪呢."
+    m 1ruc "[player], 你有没有看见一头大象?"
+    m 1lud "就在这个房间里."
+    m 1husdrc "突然这么问, 是有点奇怪呢."
 
-    menu:  
-        "是,我看到一头大象了":
-            m 1ttb "哦……"
-            m 1tfb "真的吗？"
+    menu:
+        "是, 我看到一头大象了":
+            m 1ttb "哦..."
+            m 1tfb "真的吗?"
             m 2ttu "我怎么没有看到."
-            m 3esp "[player],撒谎是不好的哦."
+            m 3esp "[player], 撒谎是不好的哦."
             m 4tta "可不要当一个坏孩子."
-            m 4tua "……"
+            m 4tua "..."
             m 5hub "哈哈~"
             m 5tuu "开个玩笑."
 
-        "否,我没有看到一头大象":
-            m 1tub "当然了,笨蛋[player]."
-            m 4huu "房间里面怎么会有大象呢？"
+        "否, 我没有看到一头大象":
+            m 1tub "当然了, 笨蛋 [player]."
+            m 4huu "房间里怎么会有大象呢?"
             m 5huu "哈哈~"
 
 #       "真相？":
 #           jump lzp_monika_sdgg41_456
 
     m 4huu "{i}the elephant in the room{/i}"
-    m 4eub "这是一个来自英国的俗语."
-    m 3esc "‘房间里面的大象’"
-    m 3essdld "并不是指真的有大象在房间里,而是一种比喻."
-    m 3gssdld "用来形容那些明明非常明显、大家都看在眼里,却因为尴尬、不适、害怕冲突等原因,刻意回避、不愿提及的问题或事实."
-    m 1gkx "比如说夏树和优里总是会闹的不愉快……{w=0.3}{nw}"
-    extend 1mkc "当纱世里不在时,夏树和优里的矛盾就会凸显,而大家又避而不谈.我真不明白该怎么办."
-    m 2ttd "其实不光是我,夏树和优里也是知道的."
-    m 2msc "但是我们第二天都不会说,就好像这件事情真的过去了.常常导致气氛变得非常尴尬."
-    m 3tsc "这就是‘文学部里的大象’了."
-    m 3gsd "[player]其实我知道的."
-    m 3tsd "现实生活中的‘房间里的大象’远比‘文学部的大象’要多的多."
-    m 3esc "希望你不会直面这头‘大象’……"
-   
+    m 4eub "这是一个英语俗语."
+    m 3esc "“房间里的大象”"
+    m 3essdld "不是真的有大象在房间里, 而是一种比喻."
+    m 3gssdld "用来形容那些明明非常明显, 大家都看在眼里, 却因为尴尬, 害怕冲突, 刻意回避, 不愿提起的问题."
+    m 1gkx "比如说夏树和优里总是会闹得不愉快...{w=0.3}{nw}"
+    extend 1mkc "纱世里不在的时候, 她们的矛盾就会冒出来, 而大家又避而不谈. 我真不明白该怎么办."
+    m 2ttd "其实不光是我, 夏树和优里也是知道的."
+    m 2msc "但第二天我们谁也不提, 好像这件事真的过去了. 结果气氛反而更尴尬."
+    m 3tsc "这就是“文学部里的大象”了."
+    m 3gsd "[player], 其实我知道的."
+    m 3tsd "现实里的“房间里的大象”, 比“文学部的大象”多得多."
+    m 3esc "希望你不会直面这头“大象”..."
+
     return
 
 #label lzp_monika_sdgg41_456:
