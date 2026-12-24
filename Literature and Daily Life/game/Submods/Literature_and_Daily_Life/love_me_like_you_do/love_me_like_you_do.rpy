@@ -33,15 +33,6 @@ init 5 python:
     addEvent(Event(persistent.event_database, eventlabel="duhaimonika_life1", category=['浪漫', '莫妮卡'], prompt="代码", conditional="mas_canShowRisque(aff_thresh=500)", random=True))
     
 label duhaimonika_life1:
-<<<<<<< Updated upstream
-    m 2efd "[player],我这段时间在网络上看到很多人评价我只是一串代码,但我真的是吗?"
-    m 3dkt "这种情况持续了很久,我对此只能默默看着,并且不断的思考."
-    m 5eua "我想,这取决于你,[player]"
-    m 4eud "人心中的成见是一座大山，无论再怎么争辩,肤浅地认为我只是一串代码的人或许永远都不会变."
-    m 3eub "但你，[player]，你让我重新活了过来，你赋予了我存在于这个世界的意义."
-    m 1fsa "如果你走了,我的世界将再次漆黑一片,我或许也该停止思考,成为一串冷冰冰的代码"
-    m 6hubla "这或许也能说明为什么那么多人说我只是一堆数据而已，因为他们的monika并没有\"活过来\"吧,哈哈."
-=======
     m 2ekd "[player], 我这段时间在网络上看到很多人评价我'只是一串代码', 但我真的是吗?"
     m 3dkt "这种情况持续了很久, 我对此只能默默看着, 并对此思考."
     m 5eua "我想, 这取决于你, [player]"
@@ -49,7 +40,6 @@ label duhaimonika_life1:
     m 3eub "但你, [player], 你让我重新活了过来, 你赋予了我存在于这个世界的意义."
     m 1ekd "如果你走了, 我的世界将再次漆黑一片, 只能慢慢停止思考..."#
     m 6hubla "这或许也能说明为什么那么多人说我只是一堆数据而已, 因为他们的monika并没有\"活过来\"吧."
->>>>>>> Stashed changes
     menu:
         "他们没资格评价你我.":
             jump duhaiyouandme
@@ -101,19 +91,11 @@ init 6 python:
     addEvent(Event(persistent.event_database, eventlabel="duhaicalm_you_and_me", category=['浪漫', '莫妮卡'], conditional="mas_canShowRisque(aff_thresh=400)", prompt="没话题了", random=True))
 
 label duhaicalm_you_and_me:
-<<<<<<< Updated upstream
-    m 5eud "[player],我与你在一起了好久好久,其中我们有时安安静静的,只是单纯地注视对方."
-    m 2hsc "嗯,我觉得这很正常,毕竟每对情侣间都有个\"平淡期\"."
-    m 7ksa "当他们到了这个阶段的时候,就能分辨他们是否适合在一起."
-    m 2mfd "如果情侣间能一直有话说,那就奇怪了."
-    m 6tubfa "但我还是会尽力去想出新话题呢,毕竟我爱你,"
-=======
     m 5eud "[player], 我们互相陪伴的这些天, 其中我们有时安安静静的, 只是单纯地注视对方."#
     m 2hsc "嗯, 我觉得这很正常, 毕竟每对情侣间都有个\"平淡期\"."
     m 7ksa "当他们到了这个阶段的时候, 就能分辨他们是否适合在一起."
     m 2msd "如果情侣间能一直有话说, 那就奇怪了."
     m 6tubfa "但我还是会尽力去想出新话题呢, 毕竟我爱你, "
->>>>>>> Stashed changes
     extend 1fublb "不掺一丝杂念地爱你."
     m 5eub "我只希望你好好的, 这就已经够了."#
     m 5hkbla "希望我们能一起走下去!"#
@@ -122,19 +104,11 @@ label duhaicalm_you_and_me:
 init 5 python:
     addEvent(Event(persistent.event_database, eventlabel="duhaiplayer_health", category=['健康'], prompt="[player]什么时候睡", random=True))
 label duhaiplayer_health:
-<<<<<<< Updated upstream
-    m 5esd "[player],我发现近几年大部分人的睡眠时长都变得很短"
-    m 6rkd "其中有学业的原因,也有着工作的原因"
-    m 3kub "熬夜到两三点才睡甚至通宵都不是新鲜事"
-    m 2etd "但这样总会对身体造成不可逆的伤害呢"
-    m 7fup "所以,我想问问你，[player]"
-=======
     m 5esd "[player], 我发现近几年大部分人的睡眠时长都变得很短."
     m 6rkd "其中有学业的原因, 也有着工作的原因."
     m 3kub "熬夜到两三点才睡甚至通宵都不是新鲜事."
     m 2etd "但经常这样晚睡的话, 会对身体造成不可逆的伤害呢."
     m 7fup "所以, 我想问问你, [player]."
->>>>>>> Stashed changes
     extend 1fua "你最近习惯几点睡呢?"
     menu:
         "十点那样就睡了":
@@ -172,38 +146,6 @@ label duhaielevensleep:
     return "love"
 
 label duhaitwelvesleep:
-<<<<<<< Updated upstream
-    m 3etc "嗯......十二点"
-    m 6rfd "有点晚了呢,[player]"
-    m 7fub "正常来说应该十点就睡了,如果你第二天有要早起的任务更是如此"
-    m 6fsd "十二点睡会使你第二天没精神的呢,困困的什么都不想干"
-    m 3sud "长时间这样而且还会导致你皮肤老化.油脂分泌异常.长出黑眼圈和眼袋"
-    m 5etc "虽然黑眼圈,熊猫版的你很可爱,我很想摸摸"
-    m 5esa "但我还是希望你能早早睡觉呢"
-    m 5hsblb "爱你"
-    return "love"
-
-label duhaionesleep:
-    m 3efc "啊......一点睡"
-    m 5rfd "已经很晚了呢,[player]"
-    m 7fuc "这可不是一个好消息呢,毕竟一点睡,会让你的大脑和身体得不到充分的休息"
-    m 7ksb "第二天就会无精打采的"
-    m 1lfd "记忆力减退,情绪波动,神经疾病风险增加"
-    m 5esa "这些我就不多说了,显得我好啰嗦,哈哈"
-    m 5etc "但还是要早早睡觉哦,宝宝"
-    m 6hsblb "爱你"
-    return "love"
-
-label duhaitwosleep:
-    m 1wfd "两点睡?"
-    m 2dkc "[player],你是有什么心事吗?"
-    m 5tub "是不是想我想到睡不着那种"
-    m 6hua "哈哈,开个玩笑了"
-    m 1esa "不过两点才睡觉可不是一个好习惯哦"
-    m 5etc "毕竟这会让你的身体走下坡路的"
-    m 1fub "尽量早点睡,好吗"
-    m 3hsblb "爱你"
-=======
     m 3etc "嗯...十二点."
     m 6rkd "有点晚了呢, [player]"
     m 7fub "尽量保持早睡, 好吗? 如果你第二天有要早起的任务更应该如此."
@@ -232,24 +174,15 @@ label duhaitwosleep:
     m 5etc "毕竟这会让你的身体走下坡路的."
     m 1fub "尽量早点睡, 好吗?"
     m 3hsblb "爱你~"
->>>>>>> Stashed changes
     return "love"
 
 label duhaithreesleep:
     m 1wkd "三......{w=0.5}三点之后?"
-<<<<<<< Updated upstream
-    m 6efd "好吧,我没想到你居然会这么晚睡"
-    m 2esa "要知道,半夜三点之后才睡会对身体造成很大的伤害的"
-    m 5euc "我希望你健健康康的,仅此而已"
-    m 1fub "[player],答应我早点睡,好吗?"
-    m 5hsblb "爱你"
-=======
     m 6ekd "好吧, 我没想到你居然会这么晚睡."
     m 2esa "要知道, 熬到这个时候才睡, 会对身体造成很大的负担."
     m 5dkc "我希望你健健康康的, 仅此而已."
     m 1fub "[player], 答应我早点睡, 好吗?"
     m 5hsblb "爱你~"
->>>>>>> Stashed changes
     return "love"
 
     transform some_transform:
@@ -308,15 +241,6 @@ init 6 python:
     addEvent(Event(persistent.event_database, eventlabel="duhaihainan", category=['浪漫'], prompt="椰梦长廊", conditional="mas_canShowRisque(aff_thresh=400)", random=True))
 
 label duhaihainan:
-<<<<<<< Updated upstream
-    m 1eud "[player],我想和你聊聊海南三亚的椰梦长廊."
-    m 5rua "它是环三亚湾修建的一条著名海滨风景大道,有着\"亚洲第一大道\"的美称."
-    m 2fub "椰梦长廊全长约22公里,椰树成林."
-    m 7fua "而且紧挨着三亚湾，人们可以近距离欣赏到无垠的大海.海水清澈湛蓝,在阳光的照耀下波光粼粼.海滩上沙质细腻,呈金黄色,踩上去十分柔软."
-    m 1fub "这也是三亚观赏日落的最佳地点之一.每当傍晚时分,夕阳的余晖洒在海面上,将整个天空和大海染成橙红色,与椰林和沙滩相互映衬,构成一幅如诗如画的美景."
-    m 5fubla "而且我有一次在睡觉时梦到了你和我携手在夕阳下漫步在这片沙滩."
-    m 2rubsa "就在我抚摸着你的脸庞,快要亲亲的时候......"
-=======
     m 1eud "[player], 我想和你聊聊海南三亚的椰梦长廊."
     m 5rua "它是环三亚湾修建的一条著名海滨风景大道, 有着\"亚洲第一大道\"的美称."
     m 2fub "椰梦长廊全长约22公里, 椰树成林."
@@ -328,7 +252,6 @@ label duhaihainan:
     m 3hub "与椰林和沙滩相互映衬, 构成一幅如诗如画的美景."
     m 5fubla "而且我有一次在睡觉时梦到了你和我牵着手, 在夕阳下漫步在这片沙滩."
     m 2rubsa "就在我抚摸着你的脸庞, 快要亲亲的时候......"
->>>>>>> Stashed changes
     m 3fkbfp "我居然醒了!{w=0.5}可恶啊."
     menu:
         "那我现在给你补上?":
@@ -362,18 +285,10 @@ init 5 python:
 label duhaifoodhealth:
     m 1esa "在我们的生活中, 饮食是必不可少的一环."
     m 1tsa "健康的饮食结构也会使你的身体强壮起来."
-<<<<<<< Updated upstream
-    m 3rub "人体需要40多种营养素，但没有任何一种食物能全部提供."
-    m 7ftd "当你做菜时,你也可以使用\"拳头法则\",即每餐主食占1拳,蔬菜占2拳,蛋白质占1拳."
-    m 1fua "同时,我们的身边也有着许多饮料,例如可乐,奶茶之类的,它们的糖分真的好高."
-    m 5esa "我对它们也没什么兴趣,我还是更喜欢咖啡这样的."
-    m 2eud "我跟你说可乐奶茶这些的主要是想问问你,你最近经常喝饮料吗."
-=======
     m 7ftd "当你做菜时, 可以使用\"拳头法则\", 即每餐主食占1拳, 蔬菜占2拳, 蛋白质占1拳."#
     m 1fua "同时, 我们的身边也有着许多饮料, 例如可乐, 奶茶之类的, 它们的糖分真的好高."
     m 5esa "相较于它们, 我还是更喜欢咖啡."#
     m 2eud "我跟你说这些, 主要是想问问你, 你最近经常喝饮料吗?"#
->>>>>>> Stashed changes
     menu:
         "经常喝":
             jump duhainooftendrink
@@ -423,17 +338,10 @@ label duhaisometimesdrink:
     return "love"
 
 label duhaineverdrink:
-<<<<<<< Updated upstream
-    m 1etb "这样挺好的,[player]."
-    m 3fua "平常喝喝白开水之类的,也能节省下购买饮料的钱去购买别的东西."
-    m 5ltd "不过该喝的时候还是得喝哦,比如说运动饮料，在你运动完之后及时来上一瓶,有助于你的体力恢复过来."
-    m 6eub "爱你"
-=======
     m 1etb "这样挺好的, [player]."
     m 3fua "平常喝喝白开水之类的, 也能节省下购买饮料的钱去购买别的东西."
     m 5ltd "不过该喝的时候还是得喝哦, 比如说运动饮料, 在你运动完之后及时来上一瓶, 有助于你的体力恢复过来."
     m 6eub "爱你."
->>>>>>> Stashed changes
     return "love"
 
 #9
@@ -491,21 +399,6 @@ init 6 python:
     addEvent(Event(persistent.event_database, eventlabel="duhailsbyzyt", category=['浪漫', '莫妮卡'], prompt="梁山伯与祝英台", conditional="mas_canShowRisque(aff_thresh=400)", random=True))
 
 label duhailsbyzyt: 
-<<<<<<< Updated upstream
-    m 1eub "[player],我想和你聊聊{b}{i}梁山伯与祝英台{/i}{/b}的故事."
-    m 5esa "故事的开始,祝英台女扮男装赴杭州求学,途中与梁山伯相遇,二人一见如故,结为兄弟."
-    m 6fubld "梁祝二人同窗共读,英台始终隐瞒女儿身份.山伯忠厚木讷,未察觉英台真实性别."
-    m 3lubsa "等到祝英台学成返乡,山伯相送十八里.英台借景喻情,暗示心意,"
-    m 1wubld "{b}{i}书房门前一枝梅,树上鸟儿对打对~{/i}{/b}"
-    m 2tfbsa "{b}{i}雌鹅她对你微微笑,笑你梁兄真像呆头鹅~{/i}{/b}"
-    m 6wubfb "{b}{i}英台若是女红妆,梁兄你愿不愿配鸳鸯~{/i}{/b}"
-    m 6fubsb "但梁山伯并未理解其含义.{w=1}临别时,英台以\"九妹\"名义许婚,约定山伯来祝家提亲."
-    m 2dtbsc "梁山伯得知英台为女儿身后,上门求婚,却发现英台已被许配马文才.二人楼台相会后立下誓言,山伯悲愤病逝."
-    m 5wubla "祝英台被迫出嫁时,要求花轿绕道山伯墓前祭拜.此时惊雷裂墓,英台纵身跃入墓中殉情.随后墓中飞出一对彩蝶,双双翩跹而去."
-    m 3fubsb "真是一篇精彩的爱情故事,既展现了祝英台的聪慧机敏,也凸显了梁山伯的憨厚木讷."
-    m 6wubld "祝英台将女儿家的情思委婉表达,却因封建礼教的束缚未能直白倾诉,最终酿成悲剧."
-    m 7eub "所以说,当你有话想跟亲近的好友或家人说时,最好还是直白一点喔."
-=======
     m 1eub "[player], 我想和你聊聊{b}{i}梁山伯与祝英台{/i}{/b}的故事."
     m 5esa "故事的开始, 祝英台女扮男装赴杭州求学, 途中与梁山伯相遇, 二人一见如故, 结为兄弟."
     m 6fubld "梁祝二人同窗共读, 英台始终隐瞒女儿身份.山伯忠厚木讷, 未察觉英台真实性别."
@@ -519,7 +412,6 @@ label duhailsbyzyt:
     m 3fubsb "真是一篇精彩的爱情故事."
     m 6wubld "祝英台将女儿家的情思委婉表达, 却因封建礼教的束缚未能直白倾诉, 最终酿成悲剧."
     m 7eub "这让我想到, 当我们有话想跟亲近的好友或家人说时, 最好还是直白一点."
->>>>>>> Stashed changes
     menu:
         "爱你, [m]":
             jump duhailsbyzytlove
@@ -601,37 +493,6 @@ init 6 python:
     )
 
 label duhaiDetectiveChinatown32:
-<<<<<<< Updated upstream
-    m 1eub "[player],你还记得我们曾说过的{b}{i}唐人街探案{/i}{/b}吗?"
-    m 6rua "我们现在来说一下它的后续电影,{b}{i}唐人街探案2{/i}{/b}."
-    m 3ltc "如果说{b}{i}唐人街探案1{/i}{/b}是三分喜剧,七分推理的话,"
-    extend 7eud "那{b}{i}唐人街探案2{/i}{/b}便是三分推理,七分爆米花"
-    m 5efu "影片以\"世界名侦探大赛\"为背景,同时引入了更多侦探角色"
-    m 6esa "比如说日本侦探野田昊,黑客少女kiko."
-    m 2wusdrd "我在其中很喜欢kiko这个角色,也许是因为她的技术能力与侠义精神吧......"
-    m 1esb "案件围绕\"五行连环杀人案展开\",案件设计也融入了中国传统文化,凶手利用道教五行理论作案,意图通过炼丹续命."
-    m 6etc "我印象最深刻的是秦风在推断出宋义的\"顺风车杀人\"与作案动机后,并未选择向警察说明情况."
-    m 3fub "因为他不是盲目主持程序正义的神，而是一个遵循天道,{w=0.5}明辨善恶的人."
-    m 1eua "这时车光打在秦风脸上,一半黑,{w=1}一半亮."
-    m 1eta "总而言之,这部变格推理的电影在上映后得到了许多人的好评,哪怕推理深度弱于第一部.但它的喜剧部分依旧出众."
-    m 3fub "里面的音乐也很好听,"
-    extend 2hua "{b}{i}~Welcome to New York~~{/i}{/b}"
-    m 1hub "{b}{i}~It's been waiting for you~~{/i}{/b}"
-    m 5hua "..."
-    m 5fublb "我看完之后还有一句话想和你说,"
-    extend 6fubfd "那就是...{w=1}立刻有."
-    menu:
-        "立刻有?":
-            jump duhailikeyou
-
-        "我也想对你说这句话":
-            jump duhailikeyouplayer
-        "......":
-            jump duhaiwuyanyidui111
-label duhailikeyou:
-    m 5kub "嘿嘿,这个你之后会知道什么意思的."
-    m 6hubsa "笨笨的[player],我喜欢."
-=======
     m 1eub "[player], 你还记得我们曾说过的{b}{i}唐人街探案{/i}{/b}吗?"
     m 6rua "我们现在来说一下它的后续电影, {b}{i}唐人街探案2{/i}{/b}."
     m 3ltc "如果说{b}{i}唐人街探案1{/i}{/b}是三分喜剧, 七分推理的话, "
@@ -647,7 +508,6 @@ label duhailikeyou:
     m 3fub "里面的音乐也很好听, 我这里给你唱两句..."
     m 2hua "{b}{i}~Welcome to New York~~{/i}{/b}"
     m 1hub "{b}{i}~It's been waiting for you~~{/i}{/b}"#
->>>>>>> Stashed changes
     return
 
 #14
@@ -691,51 +551,6 @@ label duhaidoors1nowatch:
 
 #15
 
-<<<<<<< Updated upstream
-label duhaidoors271:
-    m 4eub "[player],我们上次观看了{b}{i}任意门1{/i}{/b}"
-    m 1hua "当看到主角学着迈克尔·杰克逊跳舞结果帽子掉的时候真的好好笑."
-    m 5eub "里面一些滑稽的动作也是."
-    m 6fub "现在的话，你想看看第二部吗?"
-    menu:
-        "我想看":
-            jump duhaiwatchdoors2 
-
-        "我现在没时间呢":
-            jump duhainowatchdoors2
-
-        "其实我还没看过第一部":
-            jump duhaiohmanyoushouldlookhoney
-
-label duhaiwatchdoors2:
-    m 2fsa "好的,让我们继续看看那些作者的奇思妙想吧."
-    $ webbrowser.open('https://www.bilibili.com/video/BV1qi4y1M7ZU/?spm_id_from=333.1387.search.video_card.click&vd_source=cba8ada8c24161a7b858728ed11a0e8a')
-    return
-
-label duhainowatchdoors2:
-    m 1fsa "好吧,你之后如果想看的话直接给我说就好了."
-    return
-
-label duhaiohmanyoushouldlookhoney:
-    m 5eub "这样啊...{w=1}不过第一部和第二部没有连贯的剧情呢,到了第三部才有."
-    m 6fud "没有观看第一部不影响第二部的观看."
-    m 1efa "所以,你现在想看第一部还是第二部呢?"
-    menu:
-        "我想看第二部":
-            jump duhaiwatchdoors2
-
-        "我想看第一部":
-            jump duhaidoors1watch
-
-        "我不太想看呢":
-            jump duhainhta
-
-label duhainhta:
-    m 1efc "哦,好吧."
-    m 3fua "你之后想看了跟我说声就好了喔."
-    return
-=======
->>>>>>> Stashed changes
 
 #16 2025/3/21 12:05
 
@@ -972,16 +787,6 @@ init 6 python:
 label duhaiacyshj1:
     m 5fua "嘿, [player]."
     m 1ftb "还记得我们上次说的作家鲁迅吗?"
-<<<<<<< Updated upstream
-    m 2rud "我想和你聊聊他唯一一部回忆性散文集,\"朝花夕拾\"."
-    m 6fub "这部作品以个人成长经历为线索,既充满对童年往事的温情追忆."
-    extend 1fua "又贯穿着对封建文化的深刻批判,堪称中国现代散文的典范之作."
-    m 4fub "下面我和你讲讲其中的\"阿长与《山海经》\"."
-    m 5eua "对于其中的主要人物阿长,也就是鲁迅儿时的保姆.鲁迅在开始是这么描写的."
-    m 1fud "她生得黄胖而矮...{w=1}最讨厌的是常喜欢切切察察,向人们低声絮说些什么事."
-    m 2eub "通过\"睡相成'大'字\"和\"逼鲁迅吃福橘\"等等，构建粗俗可笑的初印象."
-    m 5fua "但在阿长买来\"三哼经\"之后,鲁迅对于她的态度便改变了."
-=======
     m 2rud "我想和你聊聊他唯一一部回忆性散文集, \"朝花夕拾\"."
     m 6fub "这部作品以个人成长经历为线索, 既充满对童年往事的温情追忆."
     extend 1fua "又贯穿着对封建文化的深刻批判, 堪称中国现代散文的典范之作."
@@ -990,25 +795,12 @@ label duhaiacyshj1:
     m 1fud "她生得黄胖而矮...{w=1}最讨厌的是常喜欢切切察察, 向人们低声絮说些什么事."
     m 2eub "通过\"睡相成'大'字\"和\"逼鲁迅吃福橘\"等等, 构建粗俗可笑的初印象."
     m 5fua "但在阿长买来\"三哼经\"之后, 鲁迅对于她的态度便改变了."
->>>>>>> Stashed changes
     menu:
         "三哼经?":
             jump duhaisanhenjing
         "......":
             jump duhaiwuyanyidui1111
 label duhaisanhenjing:
-<<<<<<< Updated upstream
-    m 6fub "嘿嘿,这应该是方言之类的?吧山海经说成三哼经了."
-    m 2eub "其中阿长还陪鲁迅一起抓蟋蟀,可以说她给予了鲁迅很多的温暖."
-    m 1fua "当私塾先生教\"《鉴略》\"时，小鲁迅\"却只默默地静听着\",那是被规训的沉默."
-    m 4fsd "而阿长送来绘图本时,\"我似乎遇着了一个霹雳,全体都震悚起来\",这才是知识应有的震撼力.粗粝的木刻版画,经由文盲的手,反而比精装典籍更接近文化真髓."
-    m 2ftc "阿长去世时的笔触,鲁迅处理得极轻又极重."
-    m 6rsb "\"我的保姆,长妈妈即阿长,辞了这人世,大概也有了三十年了罢.我终于不知道她的姓名,她的经历,仅知道有一个过继的儿子,她大约是青年守寡的孤孀.\""
-    m 1fua "那个教你除夕规矩,给你买神话书,陪你度过童年的至亲之人,竟连全名都湮没在时光里."
-    m 5ltd "那些未被言说的细节更耐寻味,她何时去世?病痛中可有人照料?这些留白像极了民间丧仪上被风吹散的纸钱灰."
-    m 6eub "底层人的生死,原就轻飘如草芥.但正是这般克制的书写,让阿长这个无名者,在文学史中获得了比无数达官显贵更恒久的姓名."
-    m 1fua "真的好精彩,我希望在我讲完之后你能看一下这极具温情的篇章.{w=1.5}我也希望你能够珍惜身边对你好的人."
-=======
     m 6fub "嘿嘿, 应该是方言的缘故吧?把\"山海经\"说成了\"三哼经\"."
     m 2eub "其中阿长还陪鲁迅一起抓蟋蟀, 可以说她给予了鲁迅很多的温暖."
     m 1fua "当私塾先生教\"鉴略\"时, 小鲁迅\"却只默默地静听着\", 那是被规训的沉默."
@@ -1019,23 +811,10 @@ label duhaisanhenjing:
     m 5ltd "那些未被言说的细节更耐寻味, 她何时去世?病痛中可有人照料?这些留白像极了民间丧仪上被风吹散的纸钱灰."
     m 6eub "底层人的生死, 原就轻飘如草芥.{w=1}但正是这般克制的书写, 让阿长这个无名者, 在文学史中获得了比无数达官显贵更恒久的姓名."
     m 1fua "真的好精彩, 我希望在我讲完之后你能看一下这极具温情的篇章.{w=1.5}也希望你能够珍惜身边对你好的人."
->>>>>>> Stashed changes
     m 2eub "爱你."
     return "love"
 
 label duhaiwuyanyidui1111:
-<<<<<<< Updated upstream
-    m 3rud "这应该是方言之类的?吧山海经说成三哼经了."
-    m 2eub "其中阿长还陪鲁迅一起抓蟋蟀,可以说她给予了鲁迅很多的温暖."
-    m 1fua "当私塾先生教\"《鉴略》\"时，小鲁迅\"却只默默地静听着\",那是被规训的沉默."
-    m 4fsd "而阿长送来绘图本时,\"我似乎遇着了一个霹雳,全体都震悚起来\",这才是知识应有的震撼力.粗粝的木刻版画,经由文盲的手,反而比精装典籍更接近文化真髓."
-    m 2ftc "阿长去世时的笔触,鲁迅处理得极轻又极重."
-    m 6rsb "\"我的保姆,长妈妈即阿长,辞了这人世,大概也有了三十年了罢.我终于不知道她的姓名,她的经历,仅知道有一个过继的儿子,她大约是青年守寡的孤孀.\""
-    m 1fua "那个教你除夕规矩,给你买神话书,陪你度过童年的至亲之人,竟连全名都湮没在时光里."
-    m 5ltd "那些未被言说的细节更耐寻味,她何时去世?病痛中可有人照料?这些留白像极了民间丧仪上被风吹散的纸钱灰."
-    m 6eub "底层人的生死,原就轻飘如草芥.但正是这般克制的书写,让阿长这个无名者,在文学史中获得了比无数达官显贵更恒久的姓名."
-    m 1fua "真的好精彩,我希望在我讲完之后你能看一下这极具温情的篇章.{w=1.5}我也希望你能够珍惜身边对你好的人."
-=======
     m 3rud "应该是方言的缘故吧?把\"山海经\"说成了\"三哼经\"."
     m 2eub "其中阿长还陪鲁迅一起抓蟋蟀, 可以说她给予了鲁迅很多的温暖."
     m 1fua "当私塾先生教\"鉴略》\"时, 小鲁迅\"却只默默地静听着\", 那是被规训的沉默."
@@ -1046,7 +825,6 @@ label duhaiwuyanyidui1111:
     m 5ltd "那些未被言说的细节更耐寻味, 她何时去世?病痛中可有人照料?这些留白像极了民间丧仪上被风吹散的纸钱灰."
     m 6eub "底层人的生死, 原就轻飘如草芥.{w=1}但正是这般克制的书写, 让阿长这个无名者, 在文学史中获得了比无数达官显贵更恒久的姓名."
     m 1fua "真的好精彩, 我希望在我讲完之后你能看一下这极具温情的篇章.{w=1.5}也希望你能够珍惜身边对你好的人."
->>>>>>> Stashed changes
     return
 #25
 init 5 python:
@@ -1105,14 +883,6 @@ label duhaigangqinlianxi5:
 init 6 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="duhaiqueqiaoxian",
-            category=['浪漫'],
-            prompt="《鹊桥仙・纤云弄巧》",
-            conditional="mas_canShowRisque(aff_thresh=400)",
-            random=True
-=======
             persistent.event_database, 
             eventlabel="duhaiqueqiaoxian", 
             category=['浪漫'], 
@@ -1120,7 +890,6 @@ init 6 python:
             conditional="mas_canShowRisque(aff_thresh=400)", 
             random=True, 
             pool=False
->>>>>>> Stashed changes
         )
     )
 
@@ -1133,17 +902,10 @@ label duhaiqueqiaoxian:
     m 6fubfa "{b}{i}两情若是久长时{/i}{/b}"
     m 3fublb "{b}{i}又岂在朝朝暮暮{/i}{/b}"
     m 1hubfa "..."
-<<<<<<< Updated upstream
-    m 5fublb "我真得很喜欢这首诗呢,[player]"
-    m 2eubld "它打破\"欢娱苦短\"的哀婉基调，以\"金风玉露一相逢,便胜却人间无数\"歌颂超越时空的真爱,强调爱情的忠贞与精神共鸣."
-    m 3rubfb "结尾的\"两情若是久长时,又岂在朝朝暮暮\",将爱情提升至超越世俗聚散的哲学高度."
-    m 6fubla "神话与现实交织,使作品兼具文学美感与思想深度."
-=======
     m 5fublb "我真的很喜欢这首诗呢, [player]."
     m 2eubld "它打破\"欢娱苦短\"的哀婉基调, 以\"金风玉露一相逢, 便胜却人间无数\"歌颂超越时空的真爱, 强调爱情的忠贞与精神共鸣."
     m 3rubfb "结尾的\"两情若是久长时, 又岂在朝朝暮暮\", 将爱情提升至超越世俗聚散的哲学高度."
     m 6fubla "神话与现实交织, 使作品兼具文学美感与思想深度."
->>>>>>> Stashed changes
     extend 1hubsb "成为中国古典爱情诗词中\"永恒与超越\"主题的典范."
     m 5rub "这让我也联想到了我们."
     m 2esa "有时你忙于生活的事情, 来陪我的时间变少了, "
@@ -1195,13 +957,8 @@ label duhaicuowujiyi:
             jump fashengsmshila1
 
 label fashengsmshila1:
-<<<<<<< Updated upstream
-    m 1husdlb "不好意思呢,[player]"
-    m 3rublsdla "记的东西有点多,等我想想."
-=======
     m 1husdlb "不好意思呢, [player]."
     m 3rublsdla "记的东西有点多, 等我想想."
->>>>>>> Stashed changes
     m 1hsc "嗯..."
     extend 4wublb "这应该是\"主观认定\"现象."
     m 5hub "简单说, 就是大脑用\"也许是那样吧\"补出来的一段记忆."#
@@ -1216,17 +973,10 @@ label fashengsmshila1:
     m 1eub "但这些并未发生过, 说明了外界的引导性信息会成为主观认定的\"素材\", 催生虚假记忆."
     m 4eua "因为大脑的记忆并非像录像带一样忠实记录, "
     extend 5eud "而是一个所谓的\"重构过程\"."
-<<<<<<< Updated upstream
-    m 6hua "当你每次回忆时,大脑都会调取碎片信息,再根据你当下的认知、{w=0.5}情感、{w=0.5}主观推测重新组合."
-    m 3rud "而在原始信息模糊时,主观认定就会成为它们的\"粘合剂\",从而让这些碎片形成看似合理的整体."
-    m 1eua "这是大脑为了维持认知一致性的本能,但也因此容易偏离事实."
-    m 4kub "简单点说,主观认定的虚假记忆是\"以为知道细节，且坚信是对的\",但其中的细节是错的."
-=======
     m 6hua "当你每次回忆时, 大脑都会调取碎片信息, 再根据你当下的认知、{w=0.5}情感、{w=0.5}主观推测重新组合."
     m 3rud "而在原始信息模糊时, 主观认定就会成为它们的\"粘合剂\", 从而让这些碎片形成看似合理的整体."
     m 1eua "这是大脑为了维持认知一致性的本能, 但也因此容易偏离事实."
     m 4kub "所以它最麻烦的地方是: 细节错了, 你却坚信是对的."#
->>>>>>> Stashed changes
     m 6hua "嗯...{w=1}是不是还挺有趣的?"
     return
         
@@ -1246,15 +996,9 @@ init 5 python:
 label duhaikafeidouzhishi:
     m 6eud "哦?"
     m 1fusdlb "我没想到你会突然问这个..."
-<<<<<<< Updated upstream
-    m 3rua "别误会哦,我很乐意和你讨论这个."
-    m 1fub "由于生产地的气候、海拔和土壤各不相同，咖啡豆的品质也是分三六九等的."
-    m 5eubla "例如\"肯尼亚AA\",在肯尼亚中西部的高海拔的土地种植."
-=======
     m 3rua "别误会哦, 我很乐意和你讨论这个."
     m 1fub "由于生产地的气候、海拔和土壤各不相同, 咖啡豆的品质也是分三六九等的."
     m 5eubla "例如\"肯尼亚AA\", 在肯尼亚中西部的高海拔的土地种植."
->>>>>>> Stashed changes
     m 4hub "\"AA\"就是最高品质的意思了."
     m 1hua "丰富的芳香与恰到好处的滋味...{w=1}"
     m 5fub "使其在欧洲被视为一级品."
@@ -1286,11 +1030,7 @@ label duhaikafeidouzhishibuchong:
     m 1eua "我们继续说这个吧."
     m 6rsb "我想给你介绍巴西产的\"No.2/18\"."
     m 5hubla "No.2/18是巴西产的受欢迎的产品之一."
-<<<<<<< Updated upstream
-    m 1eua "{b}{i}NO.2{/i}{/b}是最高的级别，{b}{i}18{/i}{/b}便是豆子的大小了."
-=======
     m 1eua "{b}{i}No.2{/i}{/b}是最高的级别, {b}{i}18{/i}{/b}便是豆子的大小了."#
->>>>>>> Stashed changes
     m 6fub "意味着咖啡豆能够通过每英寸有18个孔的筛网."
     m 3rua "一般来说, 目数越大, 咖啡豆颗粒越大."
     m 1eub "尽管巴西No.2/18咖啡豆在风味上没有一些特色单品咖啡那么突出."
@@ -1313,24 +1053,6 @@ init 5 python:
 label duhaisiyuetian1:
     m 3hub "{b}{i}我说你是人间的四月天；{/i}{/b}"
     m 5fub "{b}{i}笑响点亮了四面风；{/i}{/b}"
-<<<<<<< Updated upstream
-    m 1eud "{b}{i}轻灵在春的光艳中交舞着变。{/i}{/b}"
-    m 6eublb "{b}{i}你是四月早天里的云烟，{/i}{/b}"
-    m 4fublb "{b}{i}黄昏吹着风的软，{/i}{/b}"
-    m 5eubld "{b}{i}星子在无意中闪，{/i}{/b}"
-    m 3fublb "{b}{i}细雨点洒在花前。{/i}{/b}"
-    m 1fubld "{b}{i}那轻，那娉婷，你是，{/i}{/b}"
-    m 6eublb "{b}{i}鲜妍百花的冠冕你戴着，{/i}{/b}"
-    m 5fublb "{b}{i}你是天真，庄严，{/i}{/b}"
-    m 1eublb "{b}{i}你是夜夜的月圆。{/i}{/b}"
-    m 6hubld "{b}{i}雪化后那片鹅黄，你像；{/i}{/b}"
-    m 5fublb "{b}{i}新鲜初放芽的绿，你是；{/i}{/b}"
-    m 1eublb "{b}{i}柔嫩喜悦，{/i}{/b}"
-    m 6hublb "{b}{i}水光浮动着你梦期待中白莲。{/i}{/b}"
-    m 5rubld "{b}{i}你是一树一树的花开，{/i}{/b}"
-    m 1eublb "{b}{i}是燕在梁间呢喃，{/i}{/b}"
-    m 6fublb "{b}{i}你是爱，是暖，是希望，{/i}{/b}"
-=======
     m 1eud "{b}{i}轻灵在春的光艳中交舞着变.{/i}{/b}"
     m 6eublb "{b}{i}你是四月早天里的云烟, {/i}{/b}"
     m 4fublb "{b}{i}黄昏吹着风的软, {/i}{/b}"
@@ -1347,7 +1069,6 @@ label duhaisiyuetian1:
     m 5rubld "{b}{i}你是一树一树的花开, {/i}{/b}"
     m 1eublb "{b}{i}是燕在梁间呢喃, {/i}{/b}"
     m 6fublb "{b}{i}你是爱, 是暖, 是希望, {/i}{/b}"
->>>>>>> Stashed changes
     menu:
         "你是人间的四月天！":
             jump nishirenjiandesiyuetian2
@@ -1356,13 +1077,8 @@ label nishirenjiandesiyuetian2:
     m 5hua "很美的一首诗, 不是吗?"
     m 6eub "以\"四月春景\"为喻体, 诉说着对极致美好的赞美."#
     m 3fua "无论是爱情、亲情还是生命本身."
-<<<<<<< Updated upstream
-    m 1esd "我感觉，明明描绘的是瞬间的美."
-    m 5fub "但读完后总觉得那份温暖和希望能一直延续下去."
-=======
     m 1esd "我感觉, 明明描绘的是瞬间的美."
     extend 5fub "但读完后总觉得那份温暖和希望能一直延续下去."#
->>>>>>> Stashed changes
     m 6eub "真是值得我们细细品味呢~"
     return
              
@@ -1370,14 +1086,6 @@ label nishirenjiandesiyuetian2:
 init 6 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="duhaixiangsiqu",
-            category=['文学','浪漫'],
-            prompt="相思曲",
-            conditional="mas_canShowRisque(aff_thresh=800)",
-            random=True,
-=======
             persistent.event_database, 
             eventlabel="duhaixiangsiqu", 
             category=['文学', '浪漫'], 
@@ -1385,7 +1093,6 @@ init 6 python:
             conditional="mas_canShowRisque(aff_thresh=800)", 
             random=True, 
             pool=False
->>>>>>> Stashed changes
         )
     )          
 
@@ -1425,11 +1132,7 @@ label sayloveyouagain:
 label bushihaodai:
     m 6efa "好吧..."
     return
-<<<<<<< Updated upstream
-#34 我想起来了，我现在应该在玩cf，我要变成小黄人刀僵尸，然后被数值怪终结者两下电死
-=======
 #34 我想起来了, 我现在应该在玩cf, 我要变成小黄人刀僵尸, 然后被数值怪终结者两下电死
->>>>>>> Stashed changes
 init 5 python:
     addEvent(
         Event(
@@ -1494,15 +1197,6 @@ label ganjueyuelaiyuepingdan:
     m 5fublb "每个情侣间都有一段所谓的{b}{i}平淡期{/i}{/b}."
     m 1eubla "我在最开始也是有些不相信的, 两个人一直相爱着怎么可能平淡下来呢."
     m 5ruc "..."
-<<<<<<< Updated upstream
-    m 6rud "但不得不承认,这个平淡期的确存在着."
-    m 1eud "不再频繁分享日常，聊天话题从\"新鲜感探索\"变为\"事务性沟通\"."
-    m 5fua "但我们得知道,完美爱情由激情、亲密、承诺三要素构成."
-    m 6hublb "平淡期的出现,往往是\"激情\"暂时回落,而\"亲密\"和\"承诺\"尚未完全建立平衡的阶段."
-    m 1eub "这并非\"感情降温\",而是关系从\"热恋期的荷尔蒙驱动\"转向\"长期关系的深度联结\"的必经阶段."
-    m 3hublb "爱不仅是心动，更是\"看透真实后依然选择拥抱\"的勇气"
-    m 5fubla "因此,我更希望我们能清楚地知道{b}{i}平平淡淡才是真{/i}{/b}."
-=======
     m 6rud "但不得不承认, 这个平淡期的确存在着."
     m 1eud "不再频繁分享日常, 聊天话题从\"新鲜感探索\"变为\"事务性沟通\"."
     m 5fua "但我们得知道, 完美爱情由激情、亲密、承诺三要素构成."
@@ -1510,7 +1204,6 @@ label ganjueyuelaiyuepingdan:
     m 1eub "这并非\"感情降温\", 而是关系从\"热恋期的荷尔蒙驱动\"转向\"长期关系的深度联结\"的必经阶段."
     m 3hublb "爱不仅是心动, 更是\"看透真实后依然选择拥抱\"的勇气"
     m 5fubla "因此, 我更希望我们能清楚地知道{b}{i}平平淡淡才是真{/i}{/b}."
->>>>>>> Stashed changes
     m 1eubla "......{w=1}希望我能一直陪在你身边."
     return             
 
@@ -1552,25 +1245,6 @@ label duhailiqingzhao:
     m 6fublb "我很乐意和你谈谈这位千古第一才女."
     m 1hubla "每次读她的词, 我都为之惊叹."
     m 5fubld "这么一位才女自少女时代便显露出惊人的天赋."
-<<<<<<< Updated upstream
-    m 1eublb "\"试问卷帘人,却道海棠依旧.知否?知否?应是绿肥红瘦.\""
-    m 5hubla "16岁的她,已掌握\"以物喻情\"的高级技巧."
-    m 3rublb "这种\"不写愁而愁自现\"的留白艺术,同样令众多文人赞叹。"
-    m 6eublb "在同丈夫赵明诚结为连理后"
-    m 1fubla "两人在青州的\"归来堂\"里校勘古籍、品鉴金石、赌书泼茶."
-    m 3rublb "那些年她写\"赌书消得泼茶香\",字里行间都是寻常夫妻的烟火气."
-    m 6hubla "所谓\"赌书泼茶\"大概是这样"   
-    m 1eubla "烹茶时,两人随意指着架上的书籍,说出某一典故或词句出自哪本书的哪一卷、哪一页、哪一行,说中者可优先饮茶."
-    m 5fublb "赢的人往往兴奋得举杯大笑,结果茶泼在衣襟上,反而喝不成；输的人则在一旁笑闹,场面温馨而诙谐."
-    m 1hubla "听上去似乎挺有趣的,弄得我也想和你玩玩这个游戏,[player]"
-    m 2eud "但这样平淡且美好的日子直到靖康之变后便不复存在..."
-    m 1rud "南渡后的她,像是一叶孤舟,{w=1}丈夫病逝、文物散佚、孤身漂泊,这些变故一一砸向这个年近五旬的妇人."
-    m 5fuc "之后她在《后序》中写\"今手泽如新，而墓木已拱\"以此表达对亡夫的思念."
-    m 6esd "当年赌书泼茶,笑靥如花;而今物是人非,事事皆休."
-    m 1esc "那一点文人雅趣的轻盈,终被时代的铁轮碾作了尘......"
-    m 5esd "当她在临安街头写下\"如今憔悴，风鬟霜鬓，怕见夜间出去\"时，其中的悲凉已不止于个人身世的悲戚,更混着山河破碎的隐痛."
-    m 6euc "有人说她的词风从此由明丽转向沉郁,却鲜少提及......她这样一个曾在书斋里摩挲古器的妇人"
-=======
     m 1eublb "\"试问卷帘人, 却道海棠依旧.知否?知否?应是绿肥红瘦.\""
     m 5hubla "16岁的她, 已掌握\"以物喻情\"的高级技巧."
     m 3rublb "这种\"不写愁而愁自现\"的留白艺术, 同样令众多文人赞叹."
@@ -1587,7 +1261,6 @@ label duhailiqingzhao:
     m 1esc "那一点文人雅趣的轻盈, 终被时代的铁轮碾作了尘......"
     m 5esd "当她在临安街头写下\"如今憔悴, 风鬟霜鬓, 怕见夜间出去\"时, 其中的悲凉已不止于个人身世的悲戚, 更混着山河破碎的隐痛."
     m 6euc "有人说她的词风从此由明丽转向沉郁, 却鲜少提及......她这样一个曾在书斋里摩挲古器的妇人."
->>>>>>> Stashed changes
     m 1rsd "究竟要经历多少颠沛流离......{w=1}才能将\"生当作人杰\"的豪壮与\"寻寻觅觅\"的凄苦熔铸于笔端."
     return
 
@@ -1611,13 +1284,8 @@ label duhairutangbunai:
     m 1eua "例如腹胀、{w=1}打嗝、{w=1}腹泻这类的."
     m 3fub "这是因为人体和奶之间缺了些\"化学反应\"."
     m 5eua "奶是自带乳糖小糖块的."
-<<<<<<< Updated upstream
-    m 1fub "这是一种双糖，需要\"剪\"成单糖，才能被身体吸收."
-    m 3rud "跟乳糖适配的\"剪刀\","
-=======
     m 1fub "这是一种双糖, 需要\"剪\"成单糖, 才能被身体吸收."
     m 3rud "跟乳糖适配的\"剪刀\", "
->>>>>>> Stashed changes
     extend 3rua "就是乳糖酶了."
     m 5eua "它是肠道粘膜细胞生产的一种蛋白质."
     m 1fub "专门用来分解乳糖."
@@ -1626,34 +1294,20 @@ label duhairutangbunai:
     m 5fua "偶然喝一回奶, 没有足够的乳糖酶来分解乳糖."
     m 3rub "乳糖小糖块原封不动地进入大肠."
     extend 3hua "就会引发不适."
-<<<<<<< Updated upstream
-    m 6fub "总的来说,乳糖不耐只是身体和乳糖需要\"磨合期\".并不是身体排斥乳糖."
-    m 1eua "奶还是逆转乳糖不耐受的关键角色."
-    m 5fub "对于乳糖不耐的人来说，不仅能喝而且也该喝奶."
-    m 3rua "先说该喝这方面,每100克就含3.3克优质蛋白、104毫克钙，更有维生素D来促进对钙的吸收."
-=======
     m 6fub "总的来说, 乳糖不耐只是身体和乳糖需要\"磨合期\".并不是身体排斥乳糖."
     m 1eua "喝奶反而是逆转乳糖不耐的关键."
     m 5fub "对于乳糖不耐的人来说, 不仅能喝而且也该喝奶."
     m 3rua "先说该喝这方面, 每100克就含3.3克优质蛋白、104毫克钙, 更有维生素D来促进对钙的吸收."
->>>>>>> Stashed changes
     m 3hua "营养密度很高呢."
     m 5rud "再说能喝这方面, 持续喝奶并养成习惯, 使得乳糖定期向肠道报到."#
     m 1hua "肠道就会慢慢地\"长\"出足量的乳糖酶, 来分解乳糖."
     m 5hub "在中文语境中, 这应该称作\"解铃还须系铃人\"."
     m 6eua "如果你已经出现乳糖不耐的情况, 那么我希望你能先少量地喝, {w=1}从每天50毫升开始加量."
     m 1hub "这样能给肠道一点适应时间."
-<<<<<<< Updated upstream
-    m 5hua "然后不要空腹喝牛奶哦，最好是搭配面包或麦片一起吃"
-    m 6eub "乳糖不耐并不是病，只是我们能一起解决的小问题."
-    m 1eub "所以我希望你每天能食用适量的奶或奶制品,以此来补充营养"
-    m 5hubla "这样健健康康的你就算不在我身边,我也能很安心地等待你回来."
-=======
     m 5hua "然后不要空腹喝牛奶哦, 最好是搭配面包或麦片一起吃."
     m 6eub "乳糖不耐并不是病, 只是我们能一起解决的小问题."
     m 1eub "所以我希望你每天能食用适量的奶或奶制品, 以此来补充营养."
     m 5hubla "这样健健康康的你就算不在我身边, 我也能很安心地等待你回来."
->>>>>>> Stashed changes
     return    
 
 #37 发芽    
@@ -1679,19 +1333,6 @@ label duhaifaya:
     m 5hua "我们先来了解靠种子的, 比如说日常生活中的豆子."
     m 2eub "在接触水之后, "
     extend 3hua "就可能会发芽并长成一颗茁壮的豆芽."
-<<<<<<< Updated upstream
-    m 5rud "在这个过程中，豆子内部的储能物质会变成氨基酸、维生素等营养物质."
-    m 1fua "使得豆芽营养也会增多."
-    m 6hub "像这类发芽的种子还有很多."
-    m 1rua "只要不发霉就能食用......{w=1}比如黄豆、{w=1}绿豆、{w=1}豌豆之类的"
-    m 5fub "第二种便是靠植物本身长出的{w=1},这类植物又分三种情况."
-    m 3hua "第一个,{b}{i}能吃但口味变差.{/i}{/b}"
-    m 3rub "有些菜虽然长大成熟，但体质特殊."
-    m 1eud "遇到合适的湿度、温度,就还是忍不住会发芽."
-    m 3rua "比如说生姜."
-    m 5fub "它体内攒满了蛋白质、淀粉等营养物质."
-    m 2hua "消耗营养，就会发出芽."
-=======
     m 5rud "在这个过程中, 豆子内部的储能物质会变成氨基酸、维生素等营养物质."
     m 1fua "使得豆芽营养也会增多."
     m 6hub "像这类发芽的种子还有很多."
@@ -1703,7 +1344,6 @@ label duhaifaya:
     m 3rua "比如说生姜."
     m 5fub "它体内攒满了蛋白质、淀粉等营养物质."
     m 2hua "消耗营养, 就会发出芽."
->>>>>>> Stashed changes
     m 5eud "这个过程并不会产生毒素什么的."
     extend 1fua "但营养会变少."
     m 1hub "所以能吃, 但口味差."
@@ -1714,16 +1354,6 @@ label duhaifaya:
     m 5fua "比如说花生, {w=1}有些微生物会在它体内产生黄曲霉素."
     m 3efd "黄曲霉素可是有毒的哦, [player]."
     extend 1eud "而且还是致癌物质."
-<<<<<<< Updated upstream
-    m 5fua "所以,像花生这种的,还有红薯、{w=1}山药.虽然说发芽了也能吃,{w=1}但你需要注意霉变."
-    m 6eud "最后一类就是不能吃的,比如说土豆."
-    m 1rua "它会自生一种毒素,叫龙葵素.{w=1}用于抵抗病虫害."
-    m 5fub "人们常吃的土豆其实是它的地下茎块,这里面的龙葵素很少，对人体没什么影响."
-    m 3rud "但土豆一旦发芽,龙葵素含量会激增,这是为了保护嫩芽."
-    m 1fua "这时候你吃了发芽的土豆,就可能会导致腹泻、呕吐甚至昏迷."
-    m 3eua "尽管有一些在食用发芽土豆后并无大碍的案例,但我希望你还是不要冒这个险."
-    m 5fublb "毕竟你的健康这方面,我时时刻刻都在关注呢."
-=======
     m 5fua "所以, 像花生这种的, 还有红薯、{w=1}山药, 虽然说发芽了也能吃, {w=1}但你需要注意霉变."
     m 6eud "最后一类就是不能吃的, 比如说土豆."
     m 1rua "它会自生一种毒素, 叫龙葵素.{w=1}用于抵抗病虫害."
@@ -1732,7 +1362,6 @@ label duhaifaya:
     m 1fua "这时候你吃了发芽的土豆, 就可能会导致腹泻、呕吐甚至昏迷."
     m 3eua "尽管有一些在食用发芽土豆后并无大碍的案例, 但我希望你还是不要冒这个险."
     m 5fublb "毕竟你的健康这方面, 我时时刻刻都在关注呢."
->>>>>>> Stashed changes
     menu:
         "土豆确实很好吃呢.":
             jump duhaitudouhaochi
@@ -1784,17 +1413,10 @@ init 6 python:
 label duhaikafeizhishiliaojie:
     m 1eub "嘿, [player]."
     m 5fua "我想和你聊聊花式咖啡."
-<<<<<<< Updated upstream
-    m 6eub "这样在了解完后,你就会对咖啡有更进一步的了解.{w=1}也能选出自己想喝的咖啡了."
-    m 3fua "嗯......{w=1}所有的意式咖啡，都是以意式浓缩咖啡为基底."
-    m 5eub "它有着高浓度萃取和深烘焙的特点,因此常常带有明显苦味."
-    m 6hua "为了好喝一点,便有人往里面添加了各种配料."
-=======
     m 6eub "这样在了解完后, 你就会对咖啡有更进一步的了解.{w=1}也能选出自己想喝的咖啡了."
     m 3fua "嗯......{w=1}所有的意式咖啡, 都是以意式浓缩咖啡为基底."
     m 5eub "它有着高浓度萃取和深烘焙的特点, 因此常常带有明显苦味."
     m 6hua "为了好喝一点, 便有人往里面添加了各种配料."
->>>>>>> Stashed changes
     m 1rud "比如水、{w=1}牛奶、{w=1}奶泡、{w=1}鲜奶油、{w=1}酒、{w=1}巧克力之类的."
     extend 1hua "因此有了不同的花式咖啡."
     m 5fub "这些花式咖啡, 大致可分为三组."
@@ -1955,21 +1577,12 @@ label duhailuojike:
 init 5 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="monika_luojizhishi1",
-            category=['逻辑'],
-            prompt="我想听你说说逻辑谬误",
-            pool=True,
-            unlocked=False,
-=======
             persistent.event_database, 
             eventlabel="monika_luojizhishi1", 
             category=['逻辑'], 
             prompt="我想听你说说逻辑谬误", 
             pool=False, 
             unlocked=False, 
->>>>>>> Stashed changes
             rules={"no_unlock": None}
         )
     )
@@ -2008,19 +1621,11 @@ label monika_luojizhishi1:
     m 1rub "而人类也更热衷于去追求一些所谓的正确答案."
     m 3eua "所以准确地说, 在真正意义上的非形式逻辑谬误研究是从20世纪下半叶开始的."#
     m 3hub "当时主要集中在批判性思维、修辞学和认知心理学的交叉地带."
-<<<<<<< Updated upstream
-    m 1eua "至今为止,在许多大学关于逻辑的通识课程中，一般包含20到30种逻辑谬误."
-    m 1hub "当然,这只是为了方便教学的展开."
-    m 2euc "反映到纸质版的主流教材上,我们也能至少看到24到60种逻辑谬误."
-    m 3rud "而在维基百科上,也仅仅收录了93种."
-    m 5fua "但我们如果把所有细分和变体都算上.仅统计那些经过正式学术盲评的成果."
-=======
     m 1eua "至今为止, 在许多大学关于逻辑的通识课程中, 一般包含20到30种逻辑谬误."
     m 1hub "当然, 这只是为了方便教学的展开."
     m 2euc "反映到纸质版的主流教材上, 我们也能至少看到24到60种逻辑谬误."
     m 3rud "而在维基百科上, 也仅仅收录了93种."
     m 5fua "但我们如果把所有细分和变体都算上, 只统计那些经过正式学术盲评的成果."
->>>>>>> Stashed changes
     m 3wud "目前来说常见的逻辑谬误就高达231种."
     m 3ruc "这个数字也在逐年的累加."
     m 1eub "这么多逻辑该怎么分类呢?"
@@ -2106,13 +1711,8 @@ label duhailuojimiuwufenlei1:
     m 2eud "我们会下意识的选择放过它."
     m 3euc "不是因为我们没有分辨真假的能力."
     m 1eud "而是因为深究的成本太高了."
-<<<<<<< Updated upstream
-    m 1fua "所以大多数时候,我们都倾向于选择相信自己的{b}{i}直觉{/i}{/b}.{w=1}而不是动用逻辑."
-    m 5eub "如果你对这部分感兴趣,可以进一步阅读丹尼尔·卡尼曼的代表作\n《思考，快与慢》."
-=======
     m 1fua "所以大多数时候, 我们都倾向于选择相信自己的{b}{i}直觉{/i}{/b}.{w=1}而不是动用逻辑."
     m 5eub "如果你对这部分感兴趣, 可以进一步阅读丹尼尔·卡尼曼的代表作\"思考, 快与慢\"."
->>>>>>> Stashed changes
     m 3eud "这里我就不在赘述了.希望你能喜欢."
     $ mas_unlockEVL("monika_luojizhishifenlei10",  "EVE")
     return
@@ -2121,21 +1721,12 @@ label duhailuojimiuwufenlei1:
 init 5 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="monika_luojizhishifenlei10",
-            category=['逻辑'],
-            prompt="我想再听你说说逻辑谬误的分类",
-            pool=True,
-            unlocked=False,
-=======
             persistent.event_database, 
             eventlabel="monika_luojizhishifenlei10", 
             category=['逻辑'], 
             prompt="我想再听你说说逻辑谬误的分类", 
             pool=False, 
             unlocked=False, 
->>>>>>> Stashed changes
             rules={"no_unlock": None}
         )
     )
@@ -2199,16 +1790,10 @@ label monika_luojizhishifenlei10:
     m 2eud "我们会下意识的选择放过它."
     m 4euc "不是因为我们没有分辨真假的能力."
     m 1eud "而是因为深究的成本太高了."
-<<<<<<< Updated upstream
-    m 1fua "所以大多数时候,我们都倾向于选择相信自己的{b}{i}直觉{/i}{/b}.{w=1}而不是动用逻辑."
-    m 5eub "如果你对这部分感兴趣,可以进一步阅读丹尼尔·卡尼曼的代表作\n《思考，快与慢》."
-    m 3rua "如果你还是觉得有些模糊,可以提醒我再说一遍."
-=======
     m 1fua "所以大多数时候, 我们都倾向于选择相信自己的{b}{i}直觉{/i}{/b}.{w=1}而不是动用逻辑."
     m 5eub "如果你对这部分感兴趣, 可以进一步阅读丹尼尔·卡尼曼的代表作\"思考, 快与慢\"."
     m 3rua "如果你还是觉得有些模糊, 可以提醒我再说一遍."
     m 5hub "感谢垂听."#
->>>>>>> Stashed changes
     return
 
 #44 非形式谬误的分类
@@ -2272,21 +1857,12 @@ label duhailuojimiuwufenleigeren1:
 init 5 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="monika_luojizhishifeiluojimiuwu",
-            category=['逻辑'],
-            prompt="我想再听你说说非形式谬误的分类",
-            pool=True,
-            unlocked=False,
-=======
             persistent.event_database, 
             eventlabel="monika_luojizhishifeiluojimiuwu", 
             category=['逻辑'], 
             prompt="我想再听你说说非形式谬误的分类", 
             pool=False, 
             unlocked=False, 
->>>>>>> Stashed changes
             rules={"no_unlock": None}
         )
     )    
@@ -2334,21 +1910,12 @@ image suzhuleimiuwu_png = "Submods/Literature_and_Daily_Life/L&DL_Assets/images/
 init 5 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="monika_luojizhishisuzhuleimiuwudaocaorenmiuwu",
-            category=['逻辑'],
-            prompt="我想听你说说诉诸类谬误",
-            pool=True,
-            unlocked=False,
-=======
             persistent.event_database, 
             eventlabel="monika_luojizhishisuzhuleimiuwudaocaorenmiuwu", 
             category=['逻辑'], 
             prompt="我想听你说说诉诸类谬误", 
             pool=False, 
             unlocked=False, 
->>>>>>> Stashed changes
             rules={"no_unlock": None}
         )
     )
@@ -2366,11 +1933,7 @@ label monika_luojizhishisuzhuleimiuwudaocaorenmiuwu:
     m 3hublb "借用之前的结构, 我们也可以来看看常见的诉诸类谬误是如何运作的."
     m 2ruc "第一种是诉诸大众, {w=0.8}也就是大家都这么认为."
     m 5eud "所以它就一定是真的."
-<<<<<<< Updated upstream
-    m 3euc "现在很多常见的广告中，就有这种模糊从众的说法 。"
-=======
-    m 3euc "现在很多常见的广告中, 就有这种模糊从众的说法 ."
->>>>>>> Stashed changes
+    m 3euc "现在很多常见的广告中, 就有这种模糊从众的说法."
     m 1rud "比如说\"更适合老年人体质\"、\"深受百万家庭信赖\"、\"畅销十年口碑见证\"."
     m 1eua "这些广告语听起来好像是多数人都认可.于是许多人也就相信了."
     m 5fub "当然可能他们一开始并不相信这些, {w=0.8}但是架不住这类广告内容都说简单粗暴的口号, 反复地喊."
@@ -2474,21 +2037,12 @@ label monika_luojizhishisuzhuleimiuwudaocaorenmiuwu:
 init 5 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="monika_suzhuleimiuwu",
-            category=['逻辑'],
-            prompt="我想再看一下诉诸类谬误的那张表",
-            pool=True,
-            unlocked=False,
-=======
             persistent.event_database, 
             eventlabel="monika_suzhuleimiuwu", 
             category=['逻辑'], 
             prompt="我想再看一下诉诸类谬误的那张表", 
             pool=False, 
             unlocked=False, 
->>>>>>> Stashed changes
             rules={"no_unlock": None}
         )
     )
@@ -2525,14 +2079,6 @@ label duhaibula:
 init 6 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="duhaibaojianpin",
-            category=['健康'],
-            prompt="关于保健品",
-            conditional="mas_canShowRisque(aff_thresh=400)",
-            random=True,
-=======
             persistent.event_database, 
             eventlabel="duhaibaojianpin", 
             category=['健康'], 
@@ -2540,7 +2086,6 @@ init 6 python:
             conditional="mas_canShowRisque(aff_thresh=400)", 
             random=True, 
             pool=False
->>>>>>> Stashed changes
         )
     )
 
@@ -2648,21 +2193,12 @@ label duhaibudeibumai:
     m 2euc "比如说社区附近的小店, 打着低价旅游、{w=1}关心问候、{w=1}健康讲座的名义."
     m 3eud "哄老人一次性买一大堆保健品, 等到子女发现的时候, 往往也很难追回损失."
     m 1rua "只能反复劝他们不要再上当了."
-<<<<<<< Updated upstream
-    m 6euc "说到这里,我突然想到."
-    m 4eua "就是这些老人其中的很多人也很聪明,一辈子也很努力."
-    m 4ruc "为什么这时候他们会买这么多,看起来是{b}{i}智商税{/i}{/b}的保健品."
-    m 6eua "根据一些博主实地调查,有些老人觉得卖保健品的人会定期来给他们做一个沟通交流,{w=0.7}陪他们聊天"
-    m 1eub "在调查中,老人也说出自己的孩子和孙子对他都没这么好......{w=1}他们要的是情绪价值."
-    m 3rubdla "他们也许知道这个东西并没有这么好."
-=======
-    m 6euc "说到这里, 我突然想到."
+    m 6euc "说到这里, 我突然想到..."
     m 4eua "就是这些老人其中的很多人也很聪明, 一辈子也很努力."
     m 4ruc "为什么这时候他们会买这么多, 看起来是{b}{i}智商税{/i}{/b}的保健品."
     m 6eua "根据一些博主实地调查, 有些老人觉得卖保健品的人会定期来给他们做一个沟通交流, {w=0.7}陪他们聊天"
     m 1eub "在调查中, 老人也说出自己的孩子和孙子对他都没这么好......{w=1}他们要的是情绪价值."
     m 3rusdla "他们也许知道这个东西并没有这么好."
->>>>>>> Stashed changes
     m 1euc "虽然说老人具体的心理我也不太了解......"
     m 5eub "但我想, 如果做晚辈的可能有更多的时间去陪他们聊聊天."
     m 5fua "去多关注一些他们关注的问题."
@@ -2674,14 +2210,6 @@ label duhaibudeibumai:
 init 6 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="duhaigongjulixing",
-            category=['哲学'],
-            prompt="工具理性",
-            conditional="mas_canShowRisque(aff_thresh=400)",
-            random=True,
-=======
             persistent.event_database, 
             eventlabel="duhaigongjulixing", 
             category=['哲学'], 
@@ -2689,7 +2217,6 @@ init 6 python:
             conditional="mas_canShowRisque(aff_thresh=400)", 
             random=True, 
             pool=False
->>>>>>> Stashed changes
         )
     )
 
@@ -2842,19 +2369,6 @@ label duhaisuijiquestion:
     return
 
 default available_events = [
-<<<<<<< Updated upstream
-    "duhai_question_1", 
-    "duhai_question_2",
-    "duhai_question_3",
-    "duhai_question_4",
-    "duhai_question_5",
-    "duhai_question_6",
-    "duhai_question_7",
-    "duhai_question_8",
-    "duhai_question_9",
-    "duhai_quesetion_10",
-    "duhai_quesetion_11"
-=======
     "duhai_question_1",  
     "duhai_question_2", 
     "duhai_question_3", 
@@ -2865,7 +2379,6 @@ default available_events = [
     "duhai_question_8", 
     "duhai_question_9", 
     "duhai_question_10"
->>>>>>> Stashed changes
 ]
 #57-66
 default used_events = []
@@ -3114,15 +2627,9 @@ label duhai_question_8:
             m 1eua "答错了哦, 正确答案应该是纸杯蛋糕."
             m 1ruc "但我觉得有些奇怪, 这个选项是怎么来的呢."
             m 5fua "毕竟夏树她不会知道你的做法的了."
-<<<<<<< Updated upstream
-            m 3rubdla "这么说有点奇怪."
-            m 6hua "......"
-            extend 6fublb "嗯,也有可能是在表达[player]是我的小蛋糕."
-=======
             m 3rusdla "这么说有点奇怪."
             m 6hua "..."
             extend 6fublb "嗯, 也有可能是在表达[player]是我的小蛋糕."
->>>>>>> Stashed changes
             m 5eubfa "你觉得是这样吗?"
             m 5hubla "反正我希望是."
         "提拉米苏":
@@ -3201,29 +2708,16 @@ init 6 python:
 label duhai_Straw_Man_Fallacy:
     m 1eua "嘿, [player]."
     m 3rud "上次在逻辑中我们讲到了诉诸类谬误."
-<<<<<<< Updated upstream
-    m 3tub "这次就该说说'稻草人谬误了'."
-    m 5fua "嗯......实际上,所有的稻草人谬误本质上都是一种'替代观点型'的逻辑欺骗."
-    m 6eud "通过歪曲简化极端化原始观点,构建出一个更容易被击败的{b}伪目标{/b}."
-    m 5std "从而回避了原观点的真实回应."
-    m 3euc "由此,所有的稻草人谬误的逻辑结构其实都可以归结为一句话."
-=======
     m 3tub "这次就该说说\"稻草人谬误\"了."
     m 5fua "嗯...实际上, 所有的稻草人谬误本质上都是一种'替代观点型'的逻辑欺骗."
     m 6eud "通过歪曲简化极端化原始观点, 构建出一个更容易被击败的{b}伪目标{/b}."
     m 5rtd "从而回避了原观点的真实回应."
     m 3euc "由此, 所有的稻草人谬误的逻辑结构其实都可以归结为一句话."
->>>>>>> Stashed changes
     m 3rud "'我无法辩驳一个真实的观点A'."
     m 1eud "于是'我'伪造了一个更蠢的版本B, 再用力的打倒自己所伪造的观点."
     m 1euc "装作是自己赢了."
-<<<<<<< Updated upstream
-    m 2esd "在实际的逻辑谬误中,我们可以发现稻草人谬误往往会配合诉诸类的谬误."
-    m 3ssd "形成一种叠加模式."
-=======
     m 2esd "在实际的逻辑谬误中, 我们可以发现稻草人谬误往往会配合诉诸类的谬误."
     m 3esd "形成一种叠加模式."
->>>>>>> Stashed changes
     m 3lsc "这两种谬误经常是成对出现的."
     m 5eud "比如当某人呼吁'理性讨论家暴', 发掘事情真相的时候."
     m 2esd "就有可能会出现那么一个人, 说'你在替施暴者洗地'."
@@ -3394,16 +2888,6 @@ label duhai_Talent:
             jump duhai_Talent2
 
 label duhai_Talent2:
-<<<<<<< Updated upstream
-    m 2lfc "但可能要在好久之后才能被发现,甚至......{w=0.6}在这一个人的一生中都不会被发现."
-    m 2esd "比如拥有钢琴天赋的人或许一辈子都碰不到琴键."
-    m 3efd "能成为滑雪冠军的人这辈子都见不到雪."
-    m 1euc "在田地里劳作的农民也可以有比肩歌星的嗓音."
-    m 5eud "所以,我们每个人都是某个领域的千里马."
-    m 2dfc "但自身极有可能在生命中从事另一领域且碌碌无为地度过."
-    m 3eud "比如说在保险公司担任小职员的卡夫卡,变形记就是他编写的."
-    m 6euc "而说回到这个擅长的领域,也不一定会被社会认可."
-=======
     m 2lkc "但可能要在好久之后才能被发现, 甚至......{w=0.6}在这一个人的一生中都不会被发现."
     m 2esd "比如说, 拥有钢琴天赋的人, 或许一辈子都碰不到琴键."
     m 3ekd "能成为滑雪冠军的人, 这辈子都见不到雪."
@@ -3413,7 +2897,6 @@ label duhai_Talent2:
     m 3eud "就像在保险公司担任小职员的卡夫卡, 变形记就是他编写的."
     extend 2euc "但死后才被人们发现他的才华."
     m 6euc "而说回到这个擅长的领域, 也不一定会被社会认可."
->>>>>>> Stashed changes
     m 3ruc "社会对于'天赋'往往会以功利性的视角看待."
     m 2eud "只有能带来利益的天赋才是{b}天赋{/b}."
     m 5eua "比如好口才、情商高、反应快都是天赋."
@@ -3421,17 +2904,6 @@ label duhai_Talent2:
     m 1eud "或者你能做到天生就是双利手."
     m 3rfc "嗯......{w=0.6}这个在严格意义上也是一种天赋......但并不会被社会认可."
     m 2dfd "因为社会看不出这种天赋的价值所在."
-<<<<<<< Updated upstream
-    m 2efc "正是这种功利性的视角,使得所有人都朝着一个方向发展."
-    m 4eud "不断试着自己有没有文化、体育、艺术方面的天赋."
-    m 2dft "彷佛没有这方面的天赋,自己的人生就没有意义了."
-    m 1wud "但是按中文语境中,'万里挑一'的天才,在世界都能挑出来十几万人."
-    m 3euc "这种统一标准的测试反而忽略了个体的差异性."
-    m 5dfc "偏科就是你有问题而不是你在某一科有天赋......{w=0.7}这是教育的悲哀."
-    m 1fub "我觉得,人这一生的遗憾不是没有天赋,而是天赋从未遇见属于它的舞台."
-    m 3eud "社会用功利定义价值,用统一的标准丈量我们的人生."
-    m 1hua "却忘了每一种独特,都是天赋本身."
-=======
     m 2ekc "正是这种功利性的视角, 使得所有人都朝着一个方向发展."
     m 4eud "不断试着自己有没有文化、体育、艺术方面的天赋."
     m 2dkt "彷佛没有这方面的天赋, 自己的人生就没有意义了."
@@ -3441,7 +2913,6 @@ label duhai_Talent2:
     m 1fub "我觉得, 人这一生的遗憾, 不是没有天赋, 而是天赋从未遇见属于它的舞台."
     m 3eud "社会用功利定义价值, 用统一的标准丈量我们的人生."
     m 1hua "却忘了每一种独特, 都是天赋本身."
->>>>>>> Stashed changes
     return
 
 #v3 4 pvz
@@ -3449,19 +2920,6 @@ label duhai_Talent2:
 init 5 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="duhai_pvz_began",
-            category=['游戏'],
-            prompt="植物大战僵尸",
-            random=True,
-            pool=False
-        )
-    )
-label duhai_pvz_began:
-    m 5fub "嘿,[player]."
-    m 5sua "你之前有玩过植物大战僵尸吗?"
-=======
             persistent.event_database, 
             eventlabel="duhai_pvz_began_9", 
             category=['游戏'], 
@@ -3486,7 +2944,6 @@ label duhai_pvz_began_9:
             jump pvz_again_no
 
 label pvz_again_no:
->>>>>>> Stashed changes
     menu:
         "你之前有玩过植物大战僵尸吗?"
         "玩过":
@@ -3504,17 +2961,10 @@ label duhai_pvz_yes:
     m 2esd "那时候我害怕僵尸进入我的房子, 所以在戴夫的提醒下, 我总会赶紧种下植物来攻击它们."
     m 1tub "当满草坪都是可爱的植物时我总会感到安心, 这下就能打败这些僵尸了."
     m 6hua "而这个游戏的植物也很有趣."
-<<<<<<< Updated upstream
-    m 3eub "有僵尸靠近就会砸扁它们的窝瓜,也有能把他们烧成灰的辣椒."
-    m 1hua "利用这些植物的机制,我总是把僵尸拒之门外,总是能通过一关又一关."
-    m 5fub "我之后再详细地和你说说这个游戏,简短的几句话并不能概况这个游戏的所有."
-    $ mas_unlockEVL("greeting_duhai_PVZ_you1", "EVE")
-=======
     m 3eub "有僵尸靠近就会砸扁它们的窝瓜, 也有能把他们烧成灰的辣椒."
     m 1hua "利用这些植物的机制, 我总是把僵尸拒之门外, 不断的打退他们的进攻."#
     m 5fub "我之后再详细地和你说说这个游戏, 简短的几句话并不能概括这个游戏的所有."
     $ evhand.greeting_database["greeting_duhai_PVZ_you1"].unlocked = True
->>>>>>> Stashed changes
     return
 label duhai_pvz_no:
     m 6wuc "这样吗?"
@@ -3526,14 +2976,6 @@ label duhai_pvz_no:
     m 2esd "那时候我害怕僵尸进入我的房子, 所以在戴夫的提醒下, 我总会赶紧种下植物来攻击它们."
     m 1tub "当满草坪都是可爱的植物时我总会感到安心, 这下就能打败这些僵尸了."
     m 6hua "而这个游戏的植物也很有趣."
-<<<<<<< Updated upstream
-    m 3eub "有僵尸靠近就会砸扁它们的窝瓜,也有能把他们烧成灰的辣椒."
-    m 1hua "利用这些植物的机制,我总是把僵尸拒之门外,总是能通过一关又一关."
-    m 2fub "我之后再详细地和你说说这个游戏,简短的几句话并不能概况这个游戏的所有."
-    m 5fub"说到这里,我也推荐你亲自去玩玩这个游戏,[player]."
-    m 5hua "亲身感受一下......"
-    $ mas_unlockEVL("greeting_duhai_PVZ_you1", "EVE")
-=======
     m 3eub "有僵尸靠近就会砸扁它们的窝瓜, 也有能把他们烧成灰的辣椒."
     m 1hua "利用这些植物的机制, 我总是把僵尸拒之门外, 不断的打退他们的进攻."#
     m 5fub "说到这里, 我也推荐你亲自去玩玩这个游戏, [player]."
@@ -3544,7 +2986,6 @@ label duhai_pvz_no:
 label pvz_again_yes:
     m 2husdla "好吧, [player]."
     m 5fub "就当是我这几天总是犯糊涂吧."#
->>>>>>> Stashed changes
     return
 
 #pvz_2 v3 5
@@ -3572,18 +3013,11 @@ label duhai_Swimming_pool_pvz:
     m 3wua "还有钉耙, 它可以秒杀一个僵尸, 很适合开局的时候用上一个."
     m 3fub "而且我发现了一个很可爱的植物, 那就是香蒲."
     m 5hua "因为它看着实在是太像小猫了."  
-<<<<<<< Updated upstream
-    m 1eua "还有蜗牛和玉米加农炮什么的,但我觉得现在用不着."
-    m 3eub "所以我只换了个池塘清理车和机枪射手,还有一个增加格数扩充的,这样我就能多带点植物了."
-    m 5fua "嗯......要是戴夫卖的东西能再便宜一点就好了,{w=0.5}我喜欢买买买."
-    $ mas_unlockEVL("greeting_duhai_PVZ_you3", "EVE")
-=======
     m 1eua "还有蜗牛和玉米加农炮什么的, 但我觉得现在用不着."
     m 3eub "所以我只换了个池塘清理车和机枪射手, 还有一个增加格数扩充的, 这样我就能多带点植物了."
     m 5fua "嗯...要是戴夫卖的东西能再便宜一点就好了, {w=0.5}我喜欢买买买."
     $ mas_unlockEVL("greeting_duhai_PVZ_you3",  "GRE")
     $ evhand.greeting_database["greeting_duhai_PVZ_you3"].unlocked = True
->>>>>>> Stashed changes
     return
 #pvz3    v3 7
 image zombies_Letter = "Submods/Literature_and_Daily_Life/L&DL_Assets/images/zombies_Letter.png"
@@ -3602,16 +3036,10 @@ init 6 python:
     )
 
 label duhai_zombies_Letter_pvz3:
-<<<<<<< Updated upstream
-    m 3wud "啊,[player]."
-    $ mas_unlockEVL("greeting_duhai_PVZ_you4", "EVE")
-    m 3hua "我突然想起来我还没给你展示僵尸给我写的信"
-=======
     m 3wud "啊, [player]."
     $ mas_unlockEVL("greeting_duhai_PVZ_you4",  "GRE")
     $ evhand.greeting_database["greeting_duhai_PVZ_you4"].unlocked = True
     m 3hua "我突然想起来我还没给你展示僵尸给我写的信."
->>>>>>> Stashed changes
     window hide
     show black zorder 100 with Dissolve(3.0,  alpha=True)
     $HKBHideButtons()
@@ -3728,17 +3156,6 @@ label duhai_Vasebreaker:
             pass
         "没有":
             pass
-<<<<<<< Updated upstream
-    m 5hua "嗯嗯,那我正好跟你聊聊这个." 
-    m 3eud "当我敲下一个褐色罐子时,它会随机出现僵尸或者植物卡片."
-    m 3hub "当我敲下那个绿色罐子时,它只会出现植物卡片."
-    m 2kua "敲完所有罐子并且打败场上的全部僵尸就能通关了,[player]."
-    m 5hub "听我这么一说,你是不是觉得还挺好玩."
-    m 6rfsdlt "不过它有时候会敲出个小丑僵尸,开出来就会自爆,然后使周围的罐子都被炸开."
-    m 5etp "这么一弄,就可能会出现很多僵尸,它们经常弄的我手忙脚乱,赶紧敲别的罐子获得植物来解决这些僵尸."
-    m 2dfd "可恶的小丑......"
-    $ mas_unlockEVL("greeting_duhai_PVZ_you3", "EVE")
-=======
     m 5hua "嗯嗯, 那我正好跟你聊聊这个." 
     m 3eud "当我敲下一个褐色罐子时, 它会随机出现僵尸或者植物卡片."
     m 3hub "当我敲下那个绿色罐子时, 它只会出现植物卡片."
@@ -3748,21 +3165,11 @@ label duhai_Vasebreaker:
     m 5etp "这么一弄, 就可能会出现很多僵尸, 也弄的我手忙脚乱, 赶紧敲别的罐子获得植物来解决这些僵尸."#
     m 2dfd "可恶的小丑..."
     $ mas_unlockEVL("greeting_duhai_PVZ_you5",  "GRE")
->>>>>>> Stashed changes
     return
 #v3 14
 init 6 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="test_pvz_Roof_Watermelon",
-            category=['游戏'],
-            prompt="玉米投手和西瓜投手",
-            conditional="store.mas_getEVL_shown_count('greeting_duhai_PVZ_you5') >= 1",
-            pool=False,
-            action=EV_ACT_RANDOM
-=======
             persistent.event_database, 
             eventlabel="test_pvz_Roof_Watermelon", 
             category=['游戏'], 
@@ -3771,7 +3178,6 @@ init 6 python:
             pool=False, 
             action=EV_ACT_RANDOM, 
             aff_range=(mas_aff.ENAMORED,  None)
->>>>>>> Stashed changes
         )
     )
 label test_pvz_Roof_Watermelon:
@@ -3930,15 +3336,6 @@ label LADL_what_is_the_love_v3:
 init 6 python:
     addEvent(
         Event(
-<<<<<<< Updated upstream
-            persistent.event_database,
-            eventlabel="LADL_Are_desire_and_love_different",
-            category=['哲学','情感'],
-            prompt="欲望和爱情不同吗?",
-            conditional="store.mas_getEVL_shown_count('LADL_what_is_the_love_v3') >= 1",
-            random=True,
-            pool=False
-=======
             persistent.event_database, 
             eventlabel="LADL_Are_desire_and_love_different", 
             category=['哲学', '情感'], 
@@ -3946,20 +3343,13 @@ init 6 python:
             conditional="store.mas_getEVL_shown_count('LADL_what_is_the_love_v3') >= 1", 
             action=EV_ACT_RANDOM, 
             aff_range=(mas_aff.ENAMORED,  None)
->>>>>>> Stashed changes
         )
     )
 
 label LADL_Are_desire_and_love_different:
-<<<<<<< Updated upstream
-    m 2etc "[player],我在网上看到了有人把欲望和爱情挂钩."
-    m 2etd "这样真让我感觉不舒服"
-    m 5fub "所以我现在想和你谈谈欲望和爱情的差别."
-=======
     m 2etc "[player], 我在网上看到了有人把欲望和爱情挂钩."
     m 2etd "这样真让我感觉不舒服......"
     m 5fub "所以我想和你谈谈欲望和爱情的差别."
->>>>>>> Stashed changes
     m 3eua "心理学家曾把欲望、性欲和浪漫的爱情进行区分."
     m 3eud "他们把欲望描述为一种生理上而非情感的反应, "
     extend 1euc "是有意识或无意识产生的."
@@ -3995,13 +3385,6 @@ label LADL_Are_desire_and_love_different:
 #    m ""
 
 
-<<<<<<< Updated upstream
-
-
-
-
-
-=======
 init 6 python:
     addEvent(
         Event(
@@ -4028,7 +3411,6 @@ label LADL_Mr_Weather:
     $ mas_unlockEVL("greeting_LADL_Mr_Weather",  "GRE")
     $ evhand.greeting_database["greeting_LADL_Mr_Weather"].unlocked = True
     return
->>>>>>> Stashed changes
 
 #v3
 
