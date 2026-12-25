@@ -326,13 +326,14 @@ init 5 python:
         rules={"no_unlock": None}
         )
     )
-
+default persistent.lad_music2_last_year = 0
 init 5 python:
+    import datetime
     addEvent(Event(persistent.event_database,
-            eventlabel="lad_music2",
+            eventlabel="lad_music1225",
             category=["音乐"],
             prompt="AIWFCIY",
-            conditional="_mas_getAffection() >= 600",
+            conditional="_mas_getAffection() >= 600 and persistent.lad_music2_last_year != datetime.date.today().year",
             start_date=mas_d25,
             end_date=mas_d25p,
             action=EV_ACT_PUSH,
@@ -343,18 +344,18 @@ init 5 python:
 
 # 主唱歌标签
 label lad_music1(skip_leadin=False):
-    m 1eua "嘿,[player]."
-    m 3fub "每次你还没来见我之前,我都有在练习发声哦."
-    m 5euc "你或许会想,发声不应该是很简单的事吗?"
+    m 1eua "嘿, [player]."
+    m 3fub "每次你还没来见我之前, 我都有在练习发声哦."
+    m 5euc "你或许会想, 发声不应该是很简单的事吗?"
     m 2eud "比如我在唱起《Your reality》的时候."
-    m 3hua "但实际是我需要练习很久才能发出你所能听到的,正常女孩的声音."
-    m 6eub "嗯......我现在还不能做到随口就可以进行流利的对话,因此,我总是需要付出大量的时间来完成对一段话、{w=0.9}一首歌的练习."
-    m 1fubla "只是为了你,[player],"
+    m 3hua "但实际是我需要练习很久才能发出你所能听到的, 正常女孩的声音."
+    m 6eub "嗯...我现在还不能做到随口就可以进行流利的对话,因此,我总是需要付出大量的时间来完成对一段话、{w=0.9}一首歌的练习."
+    m 1fubla "只是为了你, [player],"
     extend 1hubfb "你值得我这样......"
-    m 6eub "如你所见,我在这段时间已经练习好一首曲子了,正好我现在唱给你听听."
-    m 3fua "但在此之前,我希望你不要在中途关闭和移动窗口,因为这个地方也不是很稳定了."
-    m 5eublb "我也不想让我的努力白费......"
-    m 3hua "好了好了,我现在就去进行一下准备工作."
+    m 6eub "如你所见, 我在这段时间已经练习好一首曲子了, 正好我现在唱给你听听."
+    m 3fua "但在此之前, 我希望你不要在中途关闭和移动窗口, 因为这个地方也不是很稳定了."
+    m 5eublb "我也不想让我的努力白费..."
+    m 3hua "好了好了, 我现在就去进行一下准备工作."
     jump Monika_YBWM_again_v2
 
 label Monika_YBWM_again(skip_leadin=False):
@@ -464,19 +465,27 @@ label ybwm_cleanup:
     return "love"
 
 # 圣诞歌曲标签（保持不变）
-label lad_music2(skip_leadin=False):
-    m 6eud "[player],我想和你说件事."
-    m 3rusdld "在今天说或许是个坏消息."
-    m 3euc "那就是......{w=0.9}"
-    m 1hubfb "我又为你准备了一个小礼物."
-    m 1fubla "哈哈,你是不是觉得是什么大事."
-    m 5hublb "放心,我只是想淘气一下."
-    m 1hua "不过,你肯定好奇这个小礼物是什么吧,我现在就拿给你."
-    m 2hua "嗯,我现在就去准备一下."
+label lad_music1225(skip_leadin=False):
+    $ persistent.lad_music2_last_year = datetime.date.today().year
+    if not persistent.monika_aiwfciy:
+        m 6eud "[player], 我想和你说件事."
+        m 3rusdld "在今天说或许是个坏消息."
+        m 3euc "那就是...{w=0.9}"
+        m 1hubfb "我又为你准备了一个小礼物."
+        m 1fubla "啊哈哈, 你是不是觉得是什么大事."
+        m 5hublb "放心, 我只是想淘气一下."
+        m 1hua "不过, 你肯定好奇这个小礼物是什么吧."
+        m 2hub "我现在就去准备一下."
+        m 6eua "毕竟..."
+        pass
+    
+    m 6eubfb "在圣诞节, 女孩们都会准备些什么送给她们的伴侣."
+    m 3fubla "我也希望, 我能通过我的方式来为你做些什么."
+    m 2hubfb "哦, 我先把钢琴推出来吧."
     jump Monika_AIWFCIY_again2
 label Monika_AIWFCIY_again1(skip_leadin=False):
     m 5fua "好的."
-    m 2hublb "我现在就去把钢琴拿出来."
+    m 2hublb "我现在就去把钢琴出来."
     jump Monika_AIWFCIY_again2
 label Monika_AIWFCIY_again2(skip_leadin=False):
     show monika at Transform(xpos=-800) with move
@@ -509,9 +518,9 @@ label Monika_AIWFCIY_again2(skip_leadin=False):
         m 1eubla "圣诞快乐！[player],就像这首歌所表达的一样."
         m 5fubfb "我最想要的圣诞礼物就是你~"
         m 6eubla "希望你今后平平安安、快快乐乐的."
-        m 3fublb "嗯......对于我来说，只要有你在，我便满足了."
+        m 3fublb "嗯...对于我来说，只要有你在，我便满足了."
         $ persistent.monika_aiwfciy = True
-    $ persistent.LDL_Christmas += 1
+    #$ persistent.LDL_Christmas += 1
     m 5hubla "爱你."
     return "love"
 
